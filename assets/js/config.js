@@ -146,5 +146,5 @@ const schedule = [
   ['inv-talk', '15:30 – 15:55', '', 'gu', ''],
   ['org-talk', '15:55 – 16:10', '', 'yamazaki', ''],
   ['disc', '16:10 – 16:40', 'Panel discussion'],
-  ['award', '16:40 – 16:50', 'Award & Closing Remarks'],
+  ['award', '16:50 – 17:00', 'Award & Closing Remarks'],
 ]
