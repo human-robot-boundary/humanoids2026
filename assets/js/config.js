@@ -5,6 +5,15 @@ const workshop_date = `December 7, 2026`
 
 // Invited speakers to be announced
 const talk_speaker_details = {
+    'horii':
+    ['Takato Horii',
+     'assets/images/speakers/horii.jpg',
+     'Associate Professor',
+     'The University of Osaka',
+     'https://www.takatohorii.jp/',
+     '',
+     '',
+     ''],
     'zeng':
     ['Andy Zeng',
      'assets/images/speakers/zeng.jpg',
@@ -120,7 +129,7 @@ const org_affiliation_logos = [
 const schedule = [
   ['welcome', '9:00 – 9:10', 'Welcome talk'],
   ['inv-talk', '9:10 – 9:35', '', 'morgenstein', ''],
-  ['inv-talk', '9:35 – 10:00', '', 'gu', ''],
+  ['inv-talk', '9:35 – 10:00', '', 'horii', ''],
   ['org-talk', '10:00 – 10:15', '', 'obinata', ''],
   ['poster-setup', '10:15 – 10:25', 'Poster / Demo Setup'],
   ['lightning-talk', '10:25 – 10:30', 'Poster Lightning Talks — Group 1'],
@@ -134,7 +143,8 @@ const schedule = [
   ['org-talk', '14:30 – 14:45', '', 'seo', ''],
   ['lightning-talk', '14:45 – 14:50', 'Poster Lightning Talks — Group 2'],
   ['coffee-break', '15:00 – 15:30', 'Poster / Demo Session 2 and Coffee break'],
-  ['org-talk', '15:30 – 15:45', '', 'yamazaki', ''],
-  ['disc', '16:00 – 16:40', 'Panel discussion'],
+  ['inv-talk', '15:30 – 15:55', '', 'gu', ''],
+  ['org-talk', '15:55 – 16:10', '', 'yamazaki', ''],
+  ['disc', '16:10 – 16:40', 'Panel discussion'],
   ['award', '16:40 – 17:00', 'Award & Closing Remarks'],
 ]
