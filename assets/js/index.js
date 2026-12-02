@@ -102,10 +102,13 @@ $(document).ready(function () {
   `)
 
   // talk content
-  talk_content = Object.values(talk_speaker_details)
+  talk_content = schedule
+    .filter(entry => entry[0] === 'inv-talk')
+    .map(entry => talk_speaker_details[entry[3]])
   if (talk_content.length > 0) {
-    populate_people_html('talk-content1', talk_content.slice(0, 6))
-    populate_people_html('talk-content2', talk_content.slice(6, ))
+    const row_size = Math.ceil(talk_content.length / 2)
+    populate_people_html('talk-content1', talk_content.slice(0, row_size))
+    populate_people_html('talk-content2', talk_content.slice(row_size))
   }
 
   // organizers content
