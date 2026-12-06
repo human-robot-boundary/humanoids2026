@@ -41,14 +41,14 @@ const talk_speaker_details = {
      '',
      '',
      ''],
-    'zhou':
-    ['Calvin Zhou',
-     'assets/images/speakers/zhou.jpg',
-     'Co-Founder',
+    'ding':
+    ['Yu Ding',
+     'assets/images/speakers/ding.jpg',
+     'Head of ML',
      'RoboForce',
      'https://roboforce.ai/',
-     '',
-     '',
+     'Building Robot Intelligence for the Hardest Work',
+     'RoboForce is a frontier physical AI provider building robots for demanding industrial work. The talk will share how lessons from deployment shape our research on robotics models and how vision and touch can help robots work more reliably.',
      ''],
     'morgenstein':
     ['Kyle Morgenstein',
@@ -65,8 +65,8 @@ const talk_speaker_details = {
      '',
      'Amazon FAR',
      'https://huihanl.github.io/',
-     '',
-     '',
+     'Pretrained Vision-Language-Action Models are Surprisingly Resistant to Forgetting in Continual Learning',
+     'Continual learning is a long-standing challenge in robot policy learning, where a policy must acquire new skills over time without catastrophically forgetting previously learned ones. While prior work has extensively studied continual learning in relatively small behavior cloning (BC) policy models trained from scratch, its behavior in modern large-scale pretrained Vision-Language-Action (VLA) models remains underexplored. In this work, we find that pretrained VLAs are remarkably resistant to forgetting compared with smaller policy models trained from scratch. Simple Experience Replay (ER) works surprisingly well on VLAs, sometimes achieving zero forgetting even with a small replay data size. Our analysis reveals that pretraining plays a critical role in downstream continual learning performance: large pretrained models mitigate forgetting with a small replay buffer size while maintaining strong forward learning capabilities. Furthermore, we find that VLAs can retain relevant knowledge from prior tasks despite performance degradation during learning new tasks. This knowledge retention enables rapid recovery of seemingly forgotten skills through finetuning. Together, these insights imply that large-scale pretraining fundamentally changes the dynamics of continual learning, enabling models to continually acquire new skills over time with simple replay.',
      ''],
 }
 
@@ -139,7 +139,7 @@ const schedule = [
   ['org-talk', '12:00 – 12:15', '', 'kawaharazuka', ''],
   ['lunch-break', '12:30 – 13:30', 'Lunch'],
   ['inv-talk', '13:40 – 14:05', '', 'chen', ''],
-  ['inv-talk', '14:05 – 14:30', '', 'zhou', ''],
+  ['inv-talk', '14:05 – 14:30', '', 'ding', ''],
   ['org-talk', '14:30 – 14:45', '', 'seo', ''],
   ['lightning-talk', '14:45 – 14:50', 'Poster Lightning Talks — Group 2'],
   ['coffee-break', '15:00 – 15:30', 'Poster / Demo Session 2 and Coffee break'],
