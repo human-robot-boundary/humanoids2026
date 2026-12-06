@@ -161,7 +161,7 @@ font-style: italic;
 }
 
 #schedule-table th:first-child,
-#schedule-table td:first-child {
+#schedule-table td:first-child:not([colspan]) {
   white-space: nowrap;
 }
 
